@@ -1,0 +1,11 @@
+source_name,check_name,total_rows,failed_rows,passed_rows,created_at
+customers,duplicate_customer_id,715,15,700,2026-06-19 07:52:49.958003
+customers,invalid_required_customer_fields,700,16,684,2026-06-19 07:52:49.958003
+products,duplicate_product_id,610,10,600,2026-06-19 07:52:49.958003
+products,invalid_product_fields,600,19,581,2026-06-19 07:52:49.958003
+orders,duplicate_order_id,1220,20,1200,2026-06-19 07:52:49.958003
+orders,invalid_order_fields_or_fk,1200,288,912,2026-06-19 07:52:49.958003
+payments,duplicate_payment_id,1012,12,1000,2026-06-19 07:52:49.958003
+payments,invalid_payment_fields_or_fk,1000,514,486,2026-06-19 07:52:49.958003
+events,duplicate_event_id,1501,0,1501,2026-06-19 07:52:49.958003
+events,invalid_event_fields_or_fk,1501,352,1149,2026-06-19 07:52:49.958003
